@@ -23,8 +23,13 @@ ChatGPT
 #To Play
 Download all the assets and code put in the repository, then click play when ready.
 
-
+#ScreenShot
 <img width="325" height="204" alt="Video Game Title" src="https://github.com/user-attachments/assets/a507fa8a-25ed-4ea2-83e9-8486f18642d6" />
+
+
+#Creators
+Joseph Sackreiter
+Levi Bunde
 
 
 
