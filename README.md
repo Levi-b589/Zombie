@@ -32,6 +32,13 @@ Joseph Sackreiter
 Levi Bunde
 
 
+#Video of the game
+https://youtu.be/dX2Nk49WIp4
+
+#the Final Game Design Document 
+[Video Game Title (2).pdf](https://github.com/user-attachments/files/36241617/Video.Game.Title.2.pdf)
+
+
 
 #Credits
 InspectorJ Audio-Toilet Flush
